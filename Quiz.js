@@ -28,4 +28,4 @@ function getMonthName(month) {
     }
 }
 
-module.exports = getMonthName();
+module.exports = getMonthName;
